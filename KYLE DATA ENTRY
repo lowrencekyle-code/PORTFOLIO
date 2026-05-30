@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Kyle Piscos | Virtual Assistant Portfolio</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f7fb;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #1f2937;
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 36px;
+    }
+
+    header p {
+      font-size: 18px;
+      margin-top: 10px;
+      color: #cbd5e1;
+    }
+
+    section {
+      max-width: 900px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+
+    h2 {
+      color: #1f2937;
+      border-bottom: 2px solid #e5e7eb;
+      padding-bottom: 8px;
+      margin-bottom: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    .skills span {
+      display: inline-block;
+      background: #e5e7eb;
+      padding: 6px 10px;
+      margin: 5px;
+      border-radius: 5px;
+      font-size: 14px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #1f2937;
+      color: white;
+      margin-top: 40px;
+    }
+
+    a {
+      color: #3b82f6;
+      text-decoration: none;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Kyle Piscos</h1>
+  <p>Virtual Assistant | Data Entry | Email & SMS Marketing Assistant</p>
+</header>
+
+<section>
+  <h2>About Me</h2>
+  <div class="card">
+    <p>
+      I am a detail-oriented Virtual Assistant with skills in data entry, email management, and SMS marketing support.
+      I help businesses stay organized, communicate effectively, and improve customer engagement through efficient digital tools.
+    </p>
+  </div>
+</section>
+
+<section>
+  <h2>Skills</h2>
+  <div class="card skills">
+    <span>Data Entry</span>
+    <span>Email Management</span>
+    <span>Calendar Management</span>
+    <span>Klaviyo SMS & Email</span>
+    <span>ConvertKit</span>
+    <span>Google Sheets</span>
+    <span>Canva</span>
+    <span>Customer Support</span>
+  </div>
+</section>
+
+<section>
+  <h2>Sample Work</h2>
+
+  <div class="card">
+    <h3>Klaviyo SMS Campaign (Demo)</h3>
+    <p><strong>Campaign:</strong> Summer Sale SMS</p>
+    <p><strong>Message:</strong></p>
+    <p>
+      Hi there! ☀️ Enjoy 20% OFF today only. Use code SUMMER20 at checkout.
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>Email & SMS Automation (Demo)</h3>
+    <ul>
+      <li>Welcome SMS Flow</li>
+      <li>Abandoned Cart Recovery</li>
+      <li>Post-Purchase Follow-up</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Tools</h2>
+  <div class="card">
+    <ul>
+      <li>Klaviyo</li>
+      <li>ConvertKit</li>
+      <li>Google Workspace</li>
+      <li>Microsoft Excel</li>
+      <li>Canva</li>
+      <li>ChatGPT</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Contact</h2>
+  <div class="card">
+    <p>Email: yourname@email.com</p>
+    <p>Location: Philippines</p>
+    <p>Available for freelance / remote VA work</p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Kyle Piscos | Virtual Assistant Portfolio</p>
+</footer>
+
+</body>
+</html>
